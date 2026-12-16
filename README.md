@@ -1,6 +1,5 @@
-&#x20;<div align="center">
-
-<br/>
+ 
+<div align="center">
 
 # Kenedy Cyiza
 
@@ -8,11 +7,9 @@
 
 I build web applications, work with backend systems, and keep learning through practical development.
 
-<br/>
-
-<img src="[https://img.shields.io/badge/Full%20Stack-Developer-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/Full%20Stack-Developer-00FFB2?style=flat-square\&labelColor=101010)" /> \<img src="[https://img.shields.io/badge/Currently-Building-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/Currently-Building-00FFB2?style=flat-square\&labelColor=101010)" /> \<img src="[https://img.shields.io/badge/From-Rwanda-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/From-Rwanda-00FFB2?style=flat-square\&labelColor=101010)" />
-
-<br/>
+<img src="https://img.shields.io/badge/Full%20Stack-Developer-00FFB2?style=flat-square&labelColor=101010" alt="Full Stack Developer" />
+<img src="https://img.shields.io/badge/Currently-Building-00FFB2?style=flat-square&labelColor=101010" alt="Currently Building" />
+<img src="https://img.shields.io/badge/From-Rwanda-00FFB2?style=flat-square&labelColor=101010" alt="From Rwanda" />
 
 </div>
 
@@ -32,30 +29,11 @@ Outside web development, I also spend time learning Linux, networking, and cyber
 
 <div align="center">
 
-<p>
-<img src="[https://skillicons.dev/icons?i=html&theme=dark](https://skillicons.dev/icons?i=html\&theme=dark)" width="64" height="64" alt="HTML"/>
-<img src="[https://skillicons.dev/icons?i=css&theme=dark](https://skillicons.dev/icons?i=css\&theme=dark)" width="64" height="64" alt="CSS"/>
-<img src="[https://skillicons.dev/icons?i=js&theme=dark](https://skillicons.dev/icons?i=js\&theme=dark)" width="64" height="64" alt="JavaScript"/>
-<img src="[https://skillicons.dev/icons?i=react&theme=dark](https://skillicons.dev/icons?i=react\&theme=dark)" width="64" height="64" alt="React"/>
-<img src="[https://skillicons.dev/icons?i=tailwind&theme=dark](https://skillicons.dev/icons?i=tailwind\&theme=dark)" width="64" height="64" alt="Tailwind CSS"/>
-<img src="[https://skillicons.dev/icons?i=nodejs&theme=dark](https://skillicons.dev/icons?i=nodejs\&theme=dark)" width="64" height="64" alt="Node.js"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs&theme=dark" />
 
-<p>
-<img src="[https://skillicons.dev/icons?i=express&theme=dark](https://skillicons.dev/icons?i=express\&theme=dark)" width="64" height="64" alt="Express"/>
-<img src="[https://skillicons.dev/icons?i=php&theme=dark](https://skillicons.dev/icons?i=php\&theme=dark)" width="64" height="64" alt="PHP"/>
-<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" width="64" height="64" alt="MySQL"/>
-<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" width="64" height="64" alt="Python"/>
-<img src="[https://skillicons.dev/icons?i=git&theme=dark](https://skillicons.dev/icons?i=git\&theme=dark)" width="64" height="64" alt="Git"/>
-<img src="[https://skillicons.dev/icons?i=github&theme=dark](https://skillicons.dev/icons?i=github\&theme=dark)" width="64" height="64" alt="GitHub"/>
-</p>
+<img src="https://skillicons.dev/icons?i=express,php,mysql,python,git,github&theme=dark" />
 
-<p>
-<img src="[https://skillicons.dev/icons?i=vscode&theme=dark](https://skillicons.dev/icons?i=vscode\&theme=dark)" width="64" height="64" alt="VS Code"/>
-<img src="[https://skillicons.dev/icons?i=figma&theme=dark](https://skillicons.dev/icons?i=figma\&theme=dark)" width="64" height="64" alt="Figma"/>
-<img src="[https://skillicons.dev/icons?i=linux&theme=dark](https://skillicons.dev/icons?i=linux\&theme=dark)" width="64" height="64" alt="Linux"/>
-<img src="[https://skillicons.dev/icons?i=bash&theme=dark](https://skillicons.dev/icons?i=bash\&theme=dark)" width="64" height="64" alt="Bash"/>
-</p>
+<img src="https://skillicons.dev/icons?i=vscode,figma,linux,bash&theme=dark" />
 
 </div>
 
@@ -116,19 +94,16 @@ Focus on creating software that solves actual problems.
 
 <div align="center">
 
-<a href="mailto\:cyizakenedy\@email.com">
-<img src="[https://img.shields.io/badge/Email-Contact%20Me-00FFB2?style=flat-square&labelColor=101010&logo=gmail&logoColor=00FFB2](https://img.shields.io/badge/Email-Contact%20Me-00FFB2?style=flat-square\&labelColor=101010\&logo=gmail\&logoColor=00FFB2)" alt="Email"/>
+<a href="mailto:cyizakenedy@email.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-00FFB2?style=flat-square&labelColor=101010&logo=gmail&logoColor=00FFB2" alt="Email" />
 </a>
-&nbsp;
-<a href="[https://github.com/kenedy12a](https://github.com/kenedy12a)">
-<img src="[https://img.shields.io/badge/GitHub-kenedy12a-00FFB2?style=flat-square&labelColor=101010&logo=github&logoColor=00FFB2](https://img.shields.io/badge/GitHub-kenedy12a-00FFB2?style=flat-square\&labelColor=101010\&logo=github\&logoColor=00FFB2)" alt="GitHub"/>
+<a href="https://github.com/kenedy12a">
+<img src="https://img.shields.io/badge/GitHub-kenedy12a-00FFB2?style=flat-square&labelColor=101010&logo=github&logoColor=00FFB2" alt="GitHub" />
 </a>
-
-<br/>\<br/>
 
 *Always learning. Always building.*
 
-<sub>Last updated: December 2026\</sub>
+<sub>Last updated: December 2026</sub>
 
 </div>
 
@@ -136,8 +111,8 @@ Focus on creating software that solves actual problems.
 
 ### GitHub Contribution Snake
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github.com/kenedy12a/kenedy12a/blob/output/github-snake.svg](https://github.com/kenedy12a/kenedy12a/blob/output/github-snake.svg)" alt="GitHub contribution snake" />
+<img src="https://github.com/kenedy12a/kenedy12a/blob/output/github-snake.svg" alt="GitHub contribution snake" />
 
-\</div>
+</div>
