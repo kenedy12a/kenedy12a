@@ -40,7 +40,7 @@ I prefer learning through practical work, experimenting with technologies, and i
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,php,mysql,git,github,vscode,figma,linux,bash&theme=dark&perline=6&size=200" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,php,mysql,git,github,vscode,figma,linux,bash&theme=dark&perline=6&size=200px" />
 
 </div>
 
