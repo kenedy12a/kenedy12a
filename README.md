@@ -34,47 +34,15 @@ I work mainly with JavaScript, PHP, React, Node.js, and MySQL. I also explore Li
 
 I prefer learning through practical work, experimenting with technologies, and improving my understanding of software development.
 
----
-
 <div align="center">
 
 ### `< TECH STACK />`
 
-</div>
+<br/>
 
-<div align="center">
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
-
-<br/><br/>
-
-**Backend Development**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark" />
-
-<br/><br/>
-
-**Database**
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-<br/><br/>
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-
-<br/><br/>
-
-**Systems & Networking**
-
-<img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,php,mysql,git,github,vscode,figma,linux,bash&theme=dark&perline=6&size=70" />
 
 </div>
-
----
 
 <div align="center">
 
@@ -138,7 +106,7 @@ The purpose of software is to solve problems and make things work better.
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-00FFB2?style=flat-square&labelColor=0a0a0a&logo=gmail&logoColor=00FFB2)](mailto:cyizakenedy@email.com)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-00FFB2?style=flat-square&labelColor=0a0a0a&logo=gmail&logoColor=00FFB2)](mailto:cyizakenedy2024@email.com)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-00FFB2?style=flat-square&labelColor=0a0a0a&logo=github&logoColor=00FFB2)](https://github.com/kenedy12a)
 
