@@ -29,11 +29,11 @@ Outside web development, I also spend time learning Linux, networking, and cyber
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs&theme=dark" width="480" height="80" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs&theme=dark" width="500" height="100" />
 
-<img src="https://skillicons.dev/icons?i=express,php,mysql,python,git,github&theme=dark" width="480" height="80" />
+<img src="https://skillicons.dev/icons?i=express,php,mysql,python,git,github&theme=dark" width="500" height="100" />
 
-<img src="https://skillicons.dev/icons?i=vscode,figma,linux,bash&theme=dark" width="480" height="80" />
+<img src="https://skillicons.dev/icons?i=vscode,figma,linux,bash&theme=dark" width="500" height="100" />
 
 </div>
 
