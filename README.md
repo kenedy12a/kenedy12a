@@ -1,85 +1,82 @@
-&#x20;\<div align="center">
+&#x20;<div align="center">
 
-\<!-- KENEDY CYIZA | GITHUB PROFILE -->
+<br/>
 
-\<br/>
+# Kenedy Cyiza
 
-```text
- _  __  _____  _  _  _____  ___  _   _  ____
-| |/ / | ____|| \| || ____||  \  \_/  |     \
-|   <  |  _|  | .` ||  _|  |   \  |   |  ___/ 
-|_|\_\ |_____||_|\_||_____||_|\_\_|   |_____|
-```
+**Junior Full Stack Developer**
 
-\<br/>
+I build web applications, work with backend systems, and keep learning through practical development.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00FFB2&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+and+Learning;Turning+Ideas+Into+Working+Software](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&duration=3000\&pause=1000\&color=00FFB2\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;Building+and+Learning;Turning+Ideas+Into+Working+Software)" alt="Typing SVG" />
+<br/>
 
-\<br/>
+<img src="[https://img.shields.io/badge/Full%20Stack-Developer-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/Full%20Stack-Developer-00FFB2?style=flat-square\&labelColor=101010)" /> \<img src="[https://img.shields.io/badge/Currently-Building-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/Currently-Building-00FFB2?style=flat-square\&labelColor=101010)" /> \<img src="[https://img.shields.io/badge/From-Rwanda-00FFB2?style=flat-square&labelColor=101010](https://img.shields.io/badge/From-Rwanda-00FFB2?style=flat-square\&labelColor=101010)" />
 
-\<img src="[https://img.shields.io/badge/STATUS-BUILDING-00FFB2?style=flat-square&labelColor=0a0a0a](https://img.shields.io/badge/STATUS-BUILDING-00FFB2?style=flat-square\&labelColor=0a0a0a)" />
-\<img src="[https://img.shields.io/badge/FOCUS-Full%20Stack-00FFB2?style=flat-square&labelColor=0a0a0a](https://img.shields.io/badge/FOCUS-Full%20Stack-00FFB2?style=flat-square\&labelColor=0a0a0a)" />
-\<img src="[https://img.shields.io/badge/LOCATION-Rwanda-00FFB2?style=flat-square&labelColor=0a0a0a](https://img.shields.io/badge/LOCATION-Rwanda-00FFB2?style=flat-square\&labelColor=0a0a0a)" />
+<br/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+### About
 
-### `< IDENTITY />`
+I'm Kenedy Cyiza, a developer from Rwanda with an interest in software engineering and building useful applications.
 
-\</div>
+I work with frontend and backend technologies, databases, and development tools. I enjoy understanding how things work, solving technical problems, and turning ideas into functional software.
 
-```yaml
-name     : Kenedy Cyiza
-role     : Junior Full Stack Developer
-location : Rwanda
-focus    : Web Development & Backend Systems
-interests: Software Engineering, Linux, Cybersecurity
-approach : Learning through practical development
-```
-
-I'm a developer interested in building web applications and understanding how software works behind the scenes.
-
-My main areas of interest are frontend development, backend engineering, database management, and system administration.
-
-I enjoy solving problems, experimenting with technologies, and improving my development skills through practical work.
+Outside web development, I also spend time learning Linux, networking, and cybersecurity fundamentals.
 
 ---
 
-\<div align="center">
+### Tech Stack
 
-### `< TECH STACK />`
+<div align="center">
 
-\<br/>
+<p>
+<img src="[https://skillicons.dev/icons?i=html&theme=dark](https://skillicons.dev/icons?i=html\&theme=dark)" width="64" height="64" alt="HTML"/>
+<img src="[https://skillicons.dev/icons?i=css&theme=dark](https://skillicons.dev/icons?i=css\&theme=dark)" width="64" height="64" alt="CSS"/>
+<img src="[https://skillicons.dev/icons?i=js&theme=dark](https://skillicons.dev/icons?i=js\&theme=dark)" width="64" height="64" alt="JavaScript"/>
+<img src="[https://skillicons.dev/icons?i=react&theme=dark](https://skillicons.dev/icons?i=react\&theme=dark)" width="64" height="64" alt="React"/>
+<img src="[https://skillicons.dev/icons?i=tailwind&theme=dark](https://skillicons.dev/icons?i=tailwind\&theme=dark)" width="64" height="64" alt="Tailwind CSS"/>
+<img src="[https://skillicons.dev/icons?i=nodejs&theme=dark](https://skillicons.dev/icons?i=nodejs\&theme=dark)" width="64" height="64" alt="Node.js"/>
+</p>
 
-\<table align="center"> \<tr> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=html&theme=dark](https://skillicons.dev/icons?i=html\&theme=dark)" width="72" height="72" alt="HTML"/>\</td> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=css&theme=dark](https://skillicons.dev/icons?i=css\&theme=dark)" width="72" height="72" alt="CSS"/>\</td> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=js&theme=dark](https://skillicons.dev/icons?i=js\&theme=dark)" width="72" height="72" alt="JavaScript"/>\</td> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=react&theme=dark](https://skillicons.dev/icons?i=react\&theme=dark)" width="72" height="72" alt="React"/>\</td> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=tailwind&theme=dark](https://skillicons.dev/icons?i=tailwind\&theme=dark)" width="72" height="72" alt="Tailwind CSS"/>\</td> \<td align="center" width="16.66%">\<img src="[https://skillicons.dev/icons?i=nodejs&theme=dark](https://skillicons.dev/icons?i=nodejs\&theme=dark)" width="72" height="72" alt="Node.js"/>\</td> \</tr> \<tr> \<td align="center">\<img src="[https://skillicons.dev/icons?i=express&theme=dark](https://skillicons.dev/icons?i=express\&theme=dark)" width="72" height="72" alt="Express"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=php&theme=dark](https://skillicons.dev/icons?i=php\&theme=dark)" width="72" height="72" alt="PHP"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" width="72" height="72" alt="MySQL"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" width="72" height="72" alt="Python"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=git&theme=dark](https://skillicons.dev/icons?i=git\&theme=dark)" width="72" height="72" alt="Git"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=github&theme=dark](https://skillicons.dev/icons?i=github\&theme=dark)" width="72" height="72" alt="GitHub"/>\</td> \</tr> \<tr> \<td align="center">\<img src="[https://skillicons.dev/icons?i=vscode&theme=dark](https://skillicons.dev/icons?i=vscode\&theme=dark)" width="72" height="72" alt="VS Code"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=figma&theme=dark](https://skillicons.dev/icons?i=figma\&theme=dark)" width="72" height="72" alt="Figma"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=linux&theme=dark](https://skillicons.dev/icons?i=linux\&theme=dark)" width="72" height="72" alt="Linux"/>\</td> \<td align="center">\<img src="[https://skillicons.dev/icons?i=bash&theme=dark](https://skillicons.dev/icons?i=bash\&theme=dark)" width="72" height="72" alt="Bash"/>\</td> \<td align="center">\</td> \<td align="center">\</td> \</tr> \</table>
+<p>
+<img src="[https://skillicons.dev/icons?i=express&theme=dark](https://skillicons.dev/icons?i=express\&theme=dark)" width="64" height="64" alt="Express"/>
+<img src="[https://skillicons.dev/icons?i=php&theme=dark](https://skillicons.dev/icons?i=php\&theme=dark)" width="64" height="64" alt="PHP"/>
+<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" width="64" height="64" alt="MySQL"/>
+<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" width="64" height="64" alt="Python"/>
+<img src="[https://skillicons.dev/icons?i=git&theme=dark](https://skillicons.dev/icons?i=git\&theme=dark)" width="64" height="64" alt="Git"/>
+<img src="[https://skillicons.dev/icons?i=github&theme=dark](https://skillicons.dev/icons?i=github\&theme=dark)" width="64" height="64" alt="GitHub"/>
+</p>
 
-\</div>
+<p>
+<img src="[https://skillicons.dev/icons?i=vscode&theme=dark](https://skillicons.dev/icons?i=vscode\&theme=dark)" width="64" height="64" alt="VS Code"/>
+<img src="[https://skillicons.dev/icons?i=figma&theme=dark](https://skillicons.dev/icons?i=figma\&theme=dark)" width="64" height="64" alt="Figma"/>
+<img src="[https://skillicons.dev/icons?i=linux&theme=dark](https://skillicons.dev/icons?i=linux\&theme=dark)" width="64" height="64" alt="Linux"/>
+<img src="[https://skillicons.dev/icons?i=bash&theme=dark](https://skillicons.dev/icons?i=bash\&theme=dark)" width="64" height="64" alt="Bash"/>
+</p>
+
+</div>
 
 ---
 
-\<div align="center">
+### Additional Knowledge
 
-### `< ADDITIONAL KNOWLEDGE />`
-
-\</div>
-
-**Backend & API Development**
+**Backend Development**
 
 - REST API development
-- Express.js and Node.js
-- PHP server-side development
-- MySQL database management
+- Server-side programming with PHP and Node.js
+- Express.js
+- MySQL database design and management
 - API integration
 
-**Systems & Cybersecurity**
+**Systems & Networking**
 
 - Linux fundamentals
-- Kali Linux environment
-- Nmap and network scanning fundamentals
+- Kali Linux
 - Basic networking
+- Nmap and network scanning
 - Windows Server administration fundamentals
 
 **Development Workflow**
@@ -91,55 +88,56 @@ I enjoy solving problems, experimenting with technologies, and improving my deve
 
 ---
 
-\<div align="center">
+### Engineering Philosophy
 
-### `< ENGINEERING PHILOSOPHY />`
+**01. Understand the problem**
 
-\</div>
+Before writing code, understand what needs to be solved.
 
-**01 / Understand Before Building**
+**02. Learn by doing**
 
-Understand what a system needs to do before writing its code.
+Practical experience is an important part of becoming a better developer.
 
-**02 / Learn Through Practice**
+**03. Keep things maintainable**
 
-Build, experiment, make mistakes, and learn from them.
+Write code that is organized, readable, and easier to improve.
 
-**03 / Keep Improving**
+**04. Stay curious**
 
-There is always something new to understand and a better way to solve a problem.
+Technology changes. Keep learning and exploring new approaches.
 
-**04 / Write Maintainable Code**
+**05. Build with purpose**
 
-Code should be understandable, organized, and easier to improve.
-
-**05 / Build Useful Things**
-
-The purpose of software is to solve problems and make things work better.
+Focus on creating software that solves actual problems.
 
 ---
 
-\<div align="center">
+### Connect
 
-### `< CONNECT />`
+<div align="center">
 
-\<br/>
+<a href="mailto\:cyizakenedy\@email.com">
+<img src="[https://img.shields.io/badge/Email-Contact%20Me-00FFB2?style=flat-square&labelColor=101010&logo=gmail&logoColor=00FFB2](https://img.shields.io/badge/Email-Contact%20Me-00FFB2?style=flat-square\&labelColor=101010\&logo=gmail\&logoColor=00FFB2)" alt="Email"/>
+</a>
+&nbsp;
+<a href="[https://github.com/kenedy12a](https://github.com/kenedy12a)">
+<img src="[https://img.shields.io/badge/GitHub-kenedy12a-00FFB2?style=flat-square&labelColor=101010&logo=github&logoColor=00FFB2](https://img.shields.io/badge/GitHub-kenedy12a-00FFB2?style=flat-square\&labelColor=101010\&logo=github\&logoColor=00FFB2)" alt="GitHub"/>
+</a>
 
+<br/>\<br/>
 
- \
+*Always learning. Always building.*
 
+<sub>Last updated: December 2026\</sub>
 
-\<br/>\<br/>
-
-\<sub>Always learning. Always building.\</sub>
-
-\<br/>
-
-\<sub>Last updated: December 2026\</sub>
-
-\</div>
+</div>
 
 ---
 
-## 🐍 Snake
+### GitHub Contribution Snake
 
+\<div align="center">
+
+\<img src="[https://github.com/kenedy12a/kenedy12a/blob/output/github-snake.svg](https://github.com/kenedy12a/kenedy12a/blob/output/github-snake.svg)" alt="GitHub contribution snake" />
+
+\</div>
